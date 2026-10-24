@@ -4,9 +4,10 @@
   --font-pixel: 'VT323', 'Press Start 2P', monospace;
 }
 :root {
-  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
-  color: #4c554a;
-  background: #fbfaf6;
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  color: #25302a;
+  background: #f7f6f1;
+  color-scheme: light dark;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -15,6 +16,7 @@
 body { margin: 0; min-width: 320px; }
 button { cursor: pointer; }
 button:disabled { cursor: default; }
-button:focus-visible, a:focus-visible { outline: 3px solid #639982; outline-offset: 4px; }
+button:focus-visible, a:focus-visible { outline: 2px solid #557f62; outline-offset: 3px; }
+@media (prefers-color-scheme: dark) { :root { color: #eef0ea; background: #14161a; } button:focus-visible, a:focus-visible { outline-color: #8fc19d; } }
 button { -webkit-tap-highlight-color: transparent; }
 #root { min-height: 100svh; }

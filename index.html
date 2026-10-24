@@ -2,24 +2,54 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>몽글이 게임 타운 - 말랑한 미니게임 놀이터</title>
   <meta name="description" content="몽글이 게임 타운 - 귀엽고 말랑한 6가지 미니게임 놀이터. 한 판 45초, 작은 놀이가 만드는 포근한 하루." />
   <meta name="keywords" content="미니게임,몽글이,캐주얼게임,간식받기,짝맞추기,두더지" />
-  <meta name="theme-color" content="#edf2e5" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://game.luckygrampus.com/" />
+  <meta name="theme-color" content="#f7f6f1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="몽글이 게임 타운" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="몽글이 게임 타운" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:url" content="https://game.luckygrampus.com/" />
   <meta property="og:title" content="몽글이 게임 타운 - 말랑한 미니게임 놀이터" />
   <meta property="og:description" content="한 판 45초! 몽글이와 놀고 별사탕으로 꾸미는 작은 놀이터." />
-  <meta property="og:image" content="/icons/mongle-512.png" />
+  <meta property="og:image" content="https://game.luckygrampus.com/icons/mongle-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="몽글이 게임 타운 - 말랑한 미니게임 놀이터" />
+  <meta name="twitter:description" content="한 판 45초! 몽글이와 놀고 별사탕으로 꾸미는 작은 놀이터." />
+  <meta name="twitter:image" content="https://game.luckygrampus.com/icons/mongle-512.png" />
   <link rel="icon" type="image/svg+xml" href="/icons/mongle.svg" />
   <link rel="apple-touch-icon" href="/icons/mongle-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <title>몽글이 게임 타운 - 말랑한 미니게임 놀이터</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    html{background:#f7f6f1}
+    @media (prefers-color-scheme:dark){html{background:#14161a}}
+    .boot{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;color:#7d8873;text-align:center;padding:24px}
+    .boot img{width:64px;height:64px;opacity:.9}
+    .boot h1{margin:0;font-size:18px;font-weight:700;letter-spacing:-.02em;color:#4a5a49}
+    .boot p{margin:0;font-size:13px}
+    @media (prefers-color-scheme:dark){.boot h1{color:#e6eadf}.boot{color:#9aa391}}
+  </style>
+  <script defer src="/site-analytics.js"></script>
 </head>
 <body>
-  <div id="root"></div>
+  <div id="root">
+    <div class="boot">
+      <img src="/icons/mongle.svg" alt="" width="64" height="64" />
+      <h1>몽글이 게임 타운</h1>
+      <p>한 판 45초, 말랑한 미니게임 놀이터를 준비하고 있어요…</p>
+      <noscript><p>이 놀이터는 JavaScript가 필요해요. 브라우저 설정에서 JavaScript를 켜 주세요.</p></noscript>
+    </div>
+  </div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>

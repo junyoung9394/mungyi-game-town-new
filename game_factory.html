@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>뭉이 공장 ⚙️</title>
+<title>뭉이 공장 ⚙️ - 뭉이 게임타운</title>
 <meta name="theme-color" content="#FF85A1">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -17,7 +17,7 @@
   --pink:#FF85A1; --mint:#5EDFCA; --lav:#C4B5FF; --peach:#FFB07C; --yellow:#FFE97F;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
-body{background:var(--bg);color:#fff;font-family:'Nunito',sans-serif;min-height:100vh;overflow-x:hidden;}
+body{background:var(--bg);color:#fff;font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;min-height:100vh;overflow-x:hidden;}
 body::before{
   content:'';position:fixed;inset:0;
   background:radial-gradient(ellipse at 20% 50%,rgba(94,223,202,0.1) 0%,transparent 50%),
@@ -59,7 +59,7 @@ main{position:relative;z-index:1;padding:16px;max-width:700px;margin:0 auto;}
 .sell-btn{
   background:rgba(255,224,127,0.12);border:1px solid rgba(255,224,127,0.3);
   color:var(--yellow);border-radius:8px;padding:4px 10px;font-size:0.72rem;
-  cursor:pointer;font-family:'Nunito',sans-serif;font-weight:700;
+  cursor:pointer;font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-weight:700;
   margin-top:8px;transition:all 0.2s;
 }
 .sell-btn:hover{background:rgba(255,224,127,0.22);}
@@ -84,7 +84,7 @@ main{position:relative;z-index:1;padding:16px;max-width:700px;margin:0 auto;}
 .line-actions{display:flex;gap:8px;}
 .start-btn{
   flex:1;padding:8px;border:none;border-radius:10px;
-  font-family:'Nunito',sans-serif;font-weight:700;font-size:0.82rem;
+  font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-weight:700;font-size:0.82rem;
   cursor:pointer;transition:all 0.2s;
 }
 .btn-start{background:linear-gradient(135deg,var(--mint),#3bb5a3);color:#fff;}
@@ -94,7 +94,7 @@ main{position:relative;z-index:1;padding:16px;max-width:700px;margin:0 auto;}
 .upg-btn{
   background:rgba(196,181,255,0.12);border:1px solid rgba(196,181,255,0.3);
   color:var(--lav);border-radius:10px;padding:8px 12px;font-size:0.78rem;
-  cursor:pointer;font-family:'Nunito',sans-serif;font-weight:700;transition:all 0.2s;white-space:nowrap;
+  cursor:pointer;font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-weight:700;transition:all 0.2s;white-space:nowrap;
 }
 .upg-btn:hover{background:rgba(196,181,255,0.22);}
 .recipe-row{display:flex;align-items:center;gap:6px;font-size:0.75rem;color:rgba(255,255,255,0.45);margin-bottom:8px;flex-wrap:wrap;}
@@ -114,9 +114,27 @@ main{position:relative;z-index:1;padding:16px;max-width:700px;margin:0 auto;}
   display:none;
 }
 </style>
+<!-- town:head -->
+<link rel="canonical" href="https://game.luckygrampus.com/game_factory">
+<meta property="og:url" content="https://game.luckygrampus.com/game_factory">
+<meta name="description" content="기어와 배터리를 생산하고 라인을 업그레이드하는 방치형 공장 경영 게임. 자원을 모아 뭉이 공장을 키워보세요. 무료 웹게임, 바로 플레이!">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="뭉이 게임타운">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="뭉이 공장 ⚙️ - 뭉이 게임타운">
+<meta property="og:description" content="기어와 배터리를 생산하고 라인을 업그레이드하는 방치형 공장 경영 게임. 자원을 모아 뭉이 공장을 키워보세요. 무료 웹게임, 바로 플레이!">
+<meta property="og:image" content="https://game.luckygrampus.com/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="뭉이 공장 ⚙️ - 뭉이 게임타운">
+<meta name="twitter:description" content="기어와 배터리를 생산하고 라인을 업그레이드하는 방치형 공장 경영 게임. 자원을 모아 뭉이 공장을 키워보세요. 무료 웹게임, 바로 플레이!">
+<meta name="twitter:image" content="https://game.luckygrampus.com/icons/icon-512.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>html{background:#0c0820;color-scheme:dark}:where(h1.town-h1){margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}#home-fab{border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 4px 16px rgba(0,0,0,.35)}</style>
+<script defer src="/site-analytics.js"></script>
 </head>
 <body>
-<a href="index.html" id="home-fab">🏠</a>
+<a href="/" id="home-fab" title="뭉이 게임타운 홈으로" aria-label="뭉이 게임타운 홈으로">🏠</a>
 
 <header>
   <h1>⚙️ 뭉이 공장</h1>

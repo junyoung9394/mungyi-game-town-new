@@ -12,7 +12,6 @@
 <meta property="og:title" content="🎰 행운의 뽑기">
 <meta property="og:description" content="전설 아이템을 노려라! 50회 천장 시스템, 컬렉션 도전">
 <meta property="og:image" content="https://game.luckygrampus.com/icons/icon-512.png">
-<meta property="og:url" content="https://game.luckygrampus.com/game_gacha.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="🎰 행운의 뽑기">
@@ -34,7 +33,7 @@
   --gold:#FFE97F;
 }
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-body{font-family:'Nunito',sans-serif;min-height:100vh;background:var(--bg);display:flex;justify-content:center;align-items:flex-start;}
+body{font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;min-height:100vh;background:var(--bg);display:flex;justify-content:center;align-items:flex-start;}
 .app{width:100%;max-width:420px;min-height:100vh;background:linear-gradient(160deg,#110828 0%,#0c0820 50%,#1a0a30 100%);position:relative;overflow:hidden;display:flex;flex-direction:column;}
 
 /* Star particles */
@@ -220,14 +219,20 @@ body{font-family:'Nunito',sans-serif;min-height:100vh;background:var(--bg);displ
 #home-fab:hover{background:rgba(255,133,161,0.4);border-color:var(--pink);transform:scale(1.1);}
 #home-fab:active{transform:scale(0.92);}
 </style>
+<!-- town:head -->
+<link rel="canonical" href="https://game.luckygrampus.com/game_gacha">
+<meta property="og:url" content="https://game.luckygrampus.com/game_gacha">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>html{background:#0c0820;color-scheme:dark}:where(h1.town-h1){margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}#home-fab{border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 4px 16px rgba(0,0,0,.35)}</style>
+<script defer src="/site-analytics.js"></script>
 </head>
 <body>
-<a href="index.html" id="home-fab" title="홈으로">🏠</a>
+<a href="/" id="home-fab" title="뭉이 게임타운 홈으로" aria-label="뭉이 게임타운 홈으로">🏠</a>
 <div class="app">
   <div class="stars" id="stars"></div>
 
   <div class="header">
-    <div class="title">✨ 행운의 뽑기</div>
+    <h1 class="title town-h1">✨ 행운의 뽑기</h1>
     <div class="coin-box">🪙 <span id="coins">300</span></div>
   </div>
 

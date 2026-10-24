@@ -12,7 +12,6 @@
 <meta property="og:title" content="🫧 뽀글뽀글 대작전">
 <meta property="og:description" content="거품으로 악당을 물리쳐라! 5스테이지 + 보스 격파 액션 게임">
 <meta property="og:image" content="https://game.luckygrampus.com/icons/icon-512.png">
-<meta property="og:url" content="https://game.luckygrampus.com/game_bogle.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="🫧 뽀글뽀글 대작전">
@@ -76,9 +75,9 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated;}
   backdrop-filter:blur(20px);
 }
 .s-title{font-family:'Jua',sans-serif;font-size:26px;background:linear-gradient(135deg,var(--pink),var(--lavender));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:10px;line-height:1.3;}
-.s-sub{font-family:'Nunito',sans-serif;font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:16px;line-height:1.8;}
+.s-sub{font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:16px;line-height:1.8;}
 .s-score{font-family:'Jua',sans-serif;font-size:56px;color:var(--yellow);text-shadow:0 0 20px rgba(255,233,127,0.4);margin:8px 0;}
-.s-stat{font-family:'Nunito',sans-serif;font-size:13px;color:var(--mint);margin:4px 0;}
+.s-stat{font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:13px;color:var(--mint);margin:4px 0;}
 .s-coin{font-family:'Jua',sans-serif;font-size:18px;color:var(--yellow);margin:8px 0 16px;}
 .s-btn{
   width:100%;
@@ -95,7 +94,7 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated;}
 .how-row{display:flex;gap:8px;margin-bottom:16px;}
 .how-card{flex:1;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:14px;padding:10px 6px;text-align:center;}
 .how-card .hc-icon{font-size:22px;margin-bottom:4px;}
-.how-card .hc-text{font-family:'Nunito',sans-serif;font-size:10px;color:rgba(255,255,255,0.5);line-height:1.6;}
+.how-card .hc-text{font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:10px;color:rgba(255,255,255,0.5);line-height:1.6;}
 
 /* Stage clear banner */
 .stage-banner{
@@ -141,7 +140,7 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated;}
   }
   .pc-info-panel .panel-title{font-family:'Jua',sans-serif;font-size:15px;background:linear-gradient(135deg,var(--pink),var(--lavender));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:4px;}
   .pc-info-panel .stage-info{background:var(--glass-bg);border:1px solid var(--border);border-radius:14px;padding:14px;}
-  .pc-info-panel .key-guide{background:var(--glass-bg);border:1px solid rgba(94,223,202,0.15);border-radius:14px;padding:14px;font-family:'Nunito',sans-serif;font-size:11px;color:rgba(255,255,255,0.45);line-height:2.2;}
+  .pc-info-panel .key-guide{background:var(--glass-bg);border:1px solid rgba(94,223,202,0.15);border-radius:14px;padding:14px;font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:11px;color:rgba(255,255,255,0.45);line-height:2.2;}
   .screen-box{max-width:440px;}
 }
 @media(min-width:1200px){
@@ -170,9 +169,15 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated;}
 #home-fab:hover{background:rgba(255,133,161,0.4);border-color:var(--pink);transform:scale(1.1);}
 #home-fab:active{transform:scale(0.92);}
 </style>
+<!-- town:head -->
+<link rel="canonical" href="https://game.luckygrampus.com/game_bogle">
+<meta property="og:url" content="https://game.luckygrampus.com/game_bogle">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>html{background:#0c0820;color-scheme:dark}:where(h1.town-h1){margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}#home-fab{border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 4px 16px rgba(0,0,0,.35)}</style>
+<script defer src="/site-analytics.js"></script>
 </head>
 <body>
-<a href="index.html" id="home-fab" title="홈으로">🏠</a>
+<a href="/" id="home-fab" title="뭉이 게임타운 홈으로" aria-label="뭉이 게임타운 홈으로">🏠</a>
 <div class="app">
   <canvas id="game-canvas"></canvas>
 
@@ -202,10 +207,10 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated;}
   </div>
 
   <div class="pc-info-panel" style="display:none;" id="pc-info-panel">
-    <div class="panel-title">🫧 뽀글뽀글 대작전</div>
+    <h1 class="panel-title town-h1">🫧 뽀글뽀글 대작전</h1>
     <div class="stage-info">
-      <div style="font-family:'Nunito',sans-serif;font-size:11px;color:rgba(255,255,255,0.4);margin-bottom:8px;font-weight:700;">[ 스테이지 ]</div>
-      <div style="font-family:'Nunito',sans-serif;font-size:12px;color:rgba(255,255,255,0.65);line-height:2.2;">
+      <div style="font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:11px;color:rgba(255,255,255,0.4);margin-bottom:8px;font-weight:700;">[ 스테이지 ]</div>
+      <div style="font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:12px;color:rgba(255,255,255,0.65);line-height:2.2;">
         🌿 Stage 1 - 초원<br>🌑 Stage 2 - 동굴<br>🏜️ Stage 3 - 사막<br>🚀 Stage 4 - 우주<br>👹 Stage 5 - 보스!
       </div>
     </div>
@@ -218,8 +223,8 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated;}
       거품으로 적을 가두고<br>터뜨려서 처치!
     </div>
     <div class="stage-info" style="border-color:rgba(255,233,127,0.2);background:rgba(255,233,127,0.04);">
-      <div style="font-family:'Nunito',sans-serif;font-size:11px;color:var(--yellow);margin-bottom:8px;font-weight:700;">[ 특수 적 ]</div>
-      <div style="font-family:'Nunito',sans-serif;font-size:12px;color:rgba(255,255,255,0.55);line-height:2.2;">
+      <div style="font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:11px;color:var(--yellow);margin-bottom:8px;font-weight:700;">[ 특수 적 ]</div>
+      <div style="font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-size:12px;color:rgba(255,255,255,0.55);line-height:2.2;">
         🦇 박쥐 - 날아다님<br>👹 보스 - HP 20개
       </div>
     </div>

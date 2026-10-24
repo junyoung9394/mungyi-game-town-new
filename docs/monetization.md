@@ -97,3 +97,7 @@ python tests/monetization_smoke.py
 ```
 
 수익화 브라우저 테스트는 테스트용 설정과 모의 GPT/GA 스크립트를 네트워크 경로에서 대체합니다. 공급자 계약을 검증하며, 라이브 광고 송출·GA4 수집·실제 매출을 검증하는 테스트는 아닙니다.
+
+## 사이트 방문 통계 (site-analytics.js)
+
+`public/site-analytics.js`는 luckygrampus.com 계열 사이트 공용 방문 통계 스크립트입니다(GA4 `G-4M29ST27KY`, 페이지 조회만). 허브와 모든 독립 게임 페이지에서 `<script defer src="/site-analytics.js">`로 불러오며, `game.luckygrampus.com` 호스트에서만 동작합니다. Google 신호·광고 개인화는 끄고 DNT/GPC를 따르며, 놀이터 선택 설정에서 ‘필수만 사용’(`mongle_privacy_v1`에 `analytics:false`)을 고르면 다음 페이지 로드부터 보내지 않습니다. 위의 동의 기반 놀이 이벤트 분석(`VITE_GA_MEASUREMENT_ID`)과는 별개입니다.
