@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>우주 탐험 🚀</title>
+<title>우주 탐험 🚀 - 뭉이 게임타운</title>
 <meta name="theme-color" content="#FF85A1">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -17,7 +17,7 @@
   --pink:#FF85A1; --mint:#5EDFCA; --lav:#C4B5FF; --peach:#FFB07C; --yellow:#FFE97F;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
-body{background:var(--bg);color:#fff;font-family:'Nunito',sans-serif;min-height:100vh;overflow-x:hidden;}
+body{background:var(--bg);color:#fff;font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;min-height:100vh;overflow-x:hidden;}
 
 /* 우주 별 배경 */
 .stars-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
@@ -92,7 +92,7 @@ main{position:relative;z-index:1;padding:16px;max-width:680px;margin:0 auto;}
 
 .explore-btn{
   width:100%;padding:9px;border:none;border-radius:12px;
-  font-family:'Nunito',sans-serif;font-weight:700;font-size:0.88rem;
+  font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-weight:700;font-size:0.88rem;
   cursor:pointer;transition:all 0.2s;
 }
 .btn-explore{background:linear-gradient(135deg,var(--lav),#9b87e8);color:#fff;}
@@ -113,7 +113,7 @@ main{position:relative;z-index:1;padding:16px;max-width:680px;margin:0 auto;}
 .upg-btn{
   background:rgba(196,181,255,0.12);border:1px solid rgba(196,181,255,0.3);
   color:var(--lav);border-radius:10px;padding:6px 14px;font-size:0.78rem;
-  cursor:pointer;font-family:'Nunito',sans-serif;font-weight:700;
+  cursor:pointer;font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;font-weight:700;
   margin-top:6px;width:100%;transition:all 0.2s;
 }
 .upg-btn:hover{background:rgba(196,181,255,0.22);}
@@ -130,13 +130,31 @@ main{position:relative;z-index:1;padding:16px;max-width:680px;margin:0 auto;}
   backdrop-filter:blur(12px);z-index:999;pointer-events:none;display:none;
 }
 </style>
+<!-- town:head -->
+<link rel="canonical" href="https://game.luckygrampus.com/game_space">
+<meta property="og:url" content="https://game.luckygrampus.com/game_space">
+<meta name="description" content="로켓을 업그레이드하며 새로운 행성을 탐험하는 우주 탐험 키우기 게임. 탐험 속도와 코인 배율을 올려 은하 끝까지 가보세요. 무료 웹게임!">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="뭉이 게임타운">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="우주 탐험 🚀 - 뭉이 게임타운">
+<meta property="og:description" content="로켓을 업그레이드하며 새로운 행성을 탐험하는 우주 탐험 키우기 게임. 탐험 속도와 코인 배율을 올려 은하 끝까지 가보세요. 무료 웹게임!">
+<meta property="og:image" content="https://game.luckygrampus.com/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="우주 탐험 🚀 - 뭉이 게임타운">
+<meta name="twitter:description" content="로켓을 업그레이드하며 새로운 행성을 탐험하는 우주 탐험 키우기 게임. 탐험 속도와 코인 배율을 올려 은하 끝까지 가보세요. 무료 웹게임!">
+<meta name="twitter:image" content="https://game.luckygrampus.com/icons/icon-512.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>html{background:#0c0820;color-scheme:dark}:where(h1.town-h1){margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}#home-fab{border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 4px 16px rgba(0,0,0,.35)}</style>
+<script defer src="/site-analytics.js"></script>
 </head>
 <body>
 
 <!-- 우주 별 배경 -->
 <div class="stars-bg" id="stars-bg"></div>
 
-<a href="index.html" id="home-fab">🏠</a>
+<a href="/" id="home-fab" title="뭉이 게임타운 홈으로" aria-label="뭉이 게임타운 홈으로">🏠</a>
 
 <header>
   <h1>🚀 우주 탐험</h1>

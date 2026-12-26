@@ -12,7 +12,6 @@
 <meta property="og:title" content="🐹 두더지 잡기">
 <meta property="og:description" content="두더지를 최대한 많이 잡아라! 콤보 시스템, 황금두더지, 폭탄 주의!">
 <meta property="og:image" content="https://game.luckygrampus.com/icons/icon-512.png">
-<meta property="og:url" content="https://game.luckygrampus.com/game_mole.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="🐹 두더지 잡기">
@@ -33,7 +32,7 @@
   --glass-bg:rgba(255,255,255,0.07);--glass-blur:20px;
 }
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-body{font-family:'Nunito',sans-serif;background:var(--bg);display:flex;justify-content:center;min-height:100vh;}
+body{font-family:'Nunito','Pretendard Variable',Pretendard,sans-serif;background:var(--bg);display:flex;justify-content:center;min-height:100vh;}
 .app{width:100%;max-width:420px;min-height:100vh;background:linear-gradient(160deg,#110828 0%,#0c0820 60%,#160a30 100%);display:flex;flex-direction:column;position:relative;overflow:hidden;}
 
 /* Ambient particles */
@@ -168,12 +167,18 @@ body{font-family:'Nunito',sans-serif;background:var(--bg);display:flex;justify-c
 #home-fab:hover{background:rgba(255,133,161,0.4);border-color:var(--pink);transform:scale(1.1);}
 #home-fab:active{transform:scale(0.92);}
 </style>
+<!-- town:head -->
+<link rel="canonical" href="https://game.luckygrampus.com/game_mole">
+<meta property="og:url" content="https://game.luckygrampus.com/game_mole">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>html{background:#0c0820;color-scheme:dark}:where(h1.town-h1){margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}#home-fab{border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 4px 16px rgba(0,0,0,.35)}</style>
+<script defer src="/site-analytics.js"></script>
 </head>
 <body>
-<a href="index.html" id="home-fab" title="홈으로">🏠</a>
+<a href="/" id="home-fab" title="뭉이 게임타운 홈으로" aria-label="뭉이 게임타운 홈으로">🏠</a>
 <div class="app">
   <div class="header">
-    <div class="title">🐹 두더지 잡기</div>
+    <h1 class="title town-h1">🐹 두더지 잡기</h1>
     <div class="coin-box">🪙 <span id="coins">100</span></div>
   </div>
   <div class="hud">

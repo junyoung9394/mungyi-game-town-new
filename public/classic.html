@@ -12,7 +12,6 @@
 <meta property="og:title" content="🍬 뭉이 게임타운 - 무료 미니게임 14종">
 <meta property="og:description" content="뭉이를 키우며 즐기는 14가지 무료 미니게임! 오목 AI, 버블슈터, 두더지잡기, 스네이크 등!">
 <meta property="og:image" content="https://game.luckygrampus.com/icons/icon-512.png">
-<meta property="og:url" content="https://game.luckygrampus.com/index.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="🍬 뭉이 게임타운 - 무료 미니게임 14종">
@@ -77,7 +76,7 @@
 }
 
 body {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'Nunito','Pretendard Variable',Pretendard,sans-serif;
   background: var(--bg);
   min-height: 100vh;
   display: flex;
@@ -128,7 +127,7 @@ body::before {
 .marquee-inner {
   display: inline-block;
   animation: marquee 18s linear infinite;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'Nunito','Pretendard Variable',Pretendard,sans-serif;
   font-size: 11px; font-weight: 900;
   color: #fff; letter-spacing: 2px;
 }
@@ -141,7 +140,7 @@ body::before {
   text-align: center;
 }
 .logo-main {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'Nunito','Pretendard Variable',Pretendard,sans-serif;
   font-size: 27px; font-weight: 900; line-height: 1.2;
   background: linear-gradient(135deg, var(--pink), var(--lav), var(--mint));
   -webkit-background-clip: text; background-clip: text;
@@ -447,7 +446,7 @@ body::before {
   background: linear-gradient(135deg, var(--pink-d), var(--peach));
   border: none; border-radius: var(--r-pill);
   color: #fff; padding: 9px;
-  font-family: 'Nunito', sans-serif; font-size: 13px; font-weight: 900;
+  font-family: 'Nunito','Pretendard Variable',Pretendard,sans-serif; font-size: 13px; font-weight: 900;
   cursor: pointer; position: relative; overflow: hidden;
   box-shadow: 0 4px 12px rgba(255,77,141,.35);
 }
@@ -533,7 +532,7 @@ body::before {
   background: linear-gradient(135deg, var(--green), var(--mint-d));
   border: none; border-radius: var(--r-pill);
   color: #0c2010; padding: 15px;
-  font-family: 'Nunito', sans-serif; font-size: 15px; font-weight: 900;
+  font-family: 'Nunito','Pretendard Variable',Pretendard,sans-serif; font-size: 15px; font-weight: 900;
   cursor: pointer; margin-bottom: 10px;
   box-shadow: 0 4px 18px rgba(118,235,160,.45);
   position: relative; overflow: hidden;
@@ -547,7 +546,7 @@ body::before {
   width: 100%; background: transparent;
   border: 1px solid var(--border); border-radius: var(--r-pill);
   color: var(--dim); padding: 13px;
-  font-family: 'Nunito', sans-serif; font-size: 13px; font-weight: 700;
+  font-family: 'Nunito','Pretendard Variable',Pretendard,sans-serif; font-size: 13px; font-weight: 700;
   cursor: pointer;
 }
 
@@ -638,6 +637,12 @@ body::before {
   .prof-stats { grid-template-columns: repeat(4,1fr); }
 }
 </style>
+<!-- town:head -->
+<link rel="canonical" href="https://game.luckygrampus.com/classic">
+<meta property="og:url" content="https://game.luckygrampus.com/classic">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>html{background:#0c0820;color-scheme:dark}:where(h1.town-h1){margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}#home-fab{border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 4px 16px rgba(0,0,0,.35)}</style>
+<script defer src="/site-analytics.js"></script>
 </head>
 <body>
 <div id="particles-container"></div>
@@ -698,7 +703,7 @@ body::before {
   <div class="tab-content active" id="tab-home">
 
     <div class="header">
-      <div class="logo-main">🍬 MUNGYI GAME TOWN</div>
+      <h1 class="logo-main town-h1">🍬 MUNGYI GAME TOWN</h1>
       <div class="logo-sub">뭉이 게임타운</div>
       <div class="candy-row"><span>🍬</span><span>🍭</span><span>🧁</span><span>🍭</span><span>🍬</span></div>
     </div>
